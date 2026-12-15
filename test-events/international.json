@@ -1,0 +1,11 @@
+{
+    "transaction_id":  "TXN1004",
+    "customer_id":  "CUST104",
+    "amount":  5000,
+    "transaction_country":  "UK",
+    "home_country":  "India",
+    "transaction_hour":  14,
+    "transactions_last_10_minutes":  2,
+    "new_device":  false,
+    "average_transaction_amount":  4000
+}
